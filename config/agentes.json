@@ -1,0 +1,63 @@
+{
+  "directoraRefs": ["10000_0"],
+  "directoraEmail": "info@demo-inmobiliaria.com",
+  "directoraSignature": {
+    "nombreCompleto": "Demo Inmobiliaria",
+    "email": "info@demo-inmobiliaria.com",
+    "telefono": "900 00 00 01"
+  },
+
+  "comerciales": [
+    {
+      "keycomercial": 100001,
+      "nombreExcel": "AGENTE1",
+      "nombreCorto": "Agente 1",
+      "nombreCompleto": "Agente Uno Demo",
+      "email": "agente1@demo-inmobiliaria.com",
+      "telefono": "600 00 00 01"
+    },
+    {
+      "keycomercial": 100002,
+      "nombreExcel": "AGENTE2",
+      "nombreCorto": "Agente 2",
+      "nombreCompleto": "Agente Dos Demo",
+      "email": "agente2@demo-inmobiliaria.com",
+      "telefono": "600 00 00 02"
+    },
+    {
+      "keycomercial": 100003,
+      "nombreExcel": "AGENTE3",
+      "nombreCorto": "Agente 3",
+      "nombreCompleto": "Agente Tres Demo",
+      "email": "agente3@demo-inmobiliaria.com",
+      "telefono": "600 00 00 03"
+    },
+    {
+      "keycomercial": 100004,
+      "nombreExcel": "AGENTE4",
+      "nombreCorto": "Agente 4",
+      "nombreCompleto": "Agente Cuatro Demo",
+      "email": "agente4@demo-inmobiliaria.com",
+      "telefono": "600 00 00 04"
+    }
+  ],
+
+  "officeAdminInfo": {
+    "telefono": "900 00 00 02",
+    "nombreCompleto": "Administración Demo"
+  },
+
+  "guardias": {
+    "excel": {
+      "rowHeaderNames": 12,
+      "colDayNumber": 5,
+      "colFirstName": 6,
+      "colLastName": 13
+    },
+    "colores": {
+      "semana": "FFFFC000",
+      "sabado": "FFFFC000",
+      "noGuardia": "FFCC0066"
+    }
+  }
+}

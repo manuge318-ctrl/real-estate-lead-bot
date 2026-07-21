@@ -1,0 +1,32 @@
+{
+  "name": "inmobiliaria-bot",
+  "version": "1.0.0",
+  "description": "Bot que monitoriza leads inmobiliarios de Idealista/Fotocasa y responde automáticamente con IA",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "inmobiliaria",
+    "leads",
+    "idealista",
+    "fotocasa",
+    "anthropic"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.92.0",
+    "dotenv": "^17.4.2",
+    "exceljs": "^4.4.0",
+    "googleapis": "^171.4.0",
+    "imap-simple": "^5.1.0",
+    "luxon": "^3.7.2",
+    "mailparser": "^3.9.8",
+    "node-html-parser": "^7.1.0",
+    "pdfkit": "^0.18.0",
+    "resend": "^6.12.3"
+  }
+}
